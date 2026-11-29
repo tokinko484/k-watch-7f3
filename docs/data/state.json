@@ -19,12 +19,12 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-11": 658
+   "2026-11": 675
   },
-  "snapshot_at": "2026-11-29T05:00:56+00:00",
-  "last_trigger": "2026-11-29T05:00:56+00:00",
-  "interval_min": 183,
-  "last_count": 19,
+  "snapshot_at": "2026-11-29T07:45:43+00:00",
+  "last_trigger": "2026-11-29T07:45:43+00:00",
+  "interval_min": 164,
+  "last_count": 17,
   "seen": [
    "2287927591771024",
    "2288229525074164",
@@ -206,14 +206,17 @@
    "3408542516202922",
    "3409004029490104",
    "3409574472766393",
-   "3409620256095148"
+   "3409620256095148",
+   "3410739789316528",
+   "3410944519296055",
+   "3410961812627659"
   ],
   "primed": true,
   "n": {
-   "https://www.facebook.com/groups/rentflatkosice/": 4,
+   "https://www.facebook.com/groups/rentflatkosice/": 3,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 3,
-   "https://www.facebook.com/groups/575297962860739/": 3,
-   "https://www.facebook.com/groups/449027048994430/": 7
+   "https://www.facebook.com/groups/575297962860739/": 5,
+   "https://www.facebook.com/groups/449027048994430/": 6
   },
   "primed_groups": [
    "https://www.facebook.com/groups/rentflatkosice/",
@@ -224,7 +227,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mwuthc0q1lhkttqj5h",
    "sd_mwv04ch0wd7jjlc03",
    "sd_mwv8p8gb1b1a0q0to5",
    "sd_mwvgpzh6bfrzwlfm9",
@@ -253,13 +255,14 @@
    "sd_mx0qxu9l11zmvl9ybr",
    "sd_mx0yz7g42kcq42t5z6",
    "sd_mx16h4j1136vwatz0j",
-   "sd_mx1dg7n111hl81ezic"
+   "sd_mx1dg7n111hl81ezic",
+   "sd_mx1jc6i713qv8rru8f"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 0.55,
-   "https://www.facebook.com/groups/449027048994430/": 1.62,
+   "https://www.facebook.com/groups/rentflatkosice/": 0.39,
+   "https://www.facebook.com/groups/449027048994430/": 1.13,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
-   "https://www.facebook.com/groups/575297962860739/": 0.48
+   "https://www.facebook.com/groups/575297962860739/": 1.24
   }
  },
  "backfill_20261124": true,
