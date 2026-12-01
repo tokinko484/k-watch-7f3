@@ -18,11 +18,9 @@
  "max_price": 730,
  "filter_v": 4,
  "fb": {
-  "usage": {
-   "2026-11": 900
-  },
-  "snapshot_at": "2026-11-30T20:45:39+00:00",
-  "last_trigger": "2026-11-30T20:45:39+00:00",
+  "usage": {},
+  "snapshot_at": "2026-12-01T00:01:03+00:00",
+  "last_trigger": "2026-12-01T00:01:03+00:00",
   "interval_min": 192,
   "last_count": 20,
   "seen": [
@@ -315,7 +313,8 @@
    "https://www.facebook.com/groups/449027048994430/": 3.54,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
    "https://www.facebook.com/groups/575297962860739/": 0.75
-  }
+  },
+  "snapshot": "sd_mx3xma1xui30q1mvn"
  },
  "backfill_20261124": true,
  "tg_pending": {}
