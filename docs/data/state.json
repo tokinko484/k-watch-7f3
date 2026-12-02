@@ -19,12 +19,12 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 275
+   "2026-12": 297
   },
-  "snapshot_at": "2026-12-02T19:04:40+00:00",
-  "last_trigger": "2026-12-02T19:04:40+00:00",
-  "interval_min": 173,
-  "last_count": 18,
+  "snapshot_at": "2026-12-02T22:45:40+00:00",
+  "last_trigger": "2026-12-02T22:45:40+00:00",
+  "interval_min": 212,
+  "last_count": 22,
   "seen": [
    "2287927591771024",
    "2288229525074164",
@@ -181,6 +181,11 @@
    "2297661707464279",
    "2297663247464125",
    "2297673200796463",
+   "2297727790791004",
+   "2297737274123389",
+   "2297753577455092",
+   "2297754634121653",
+   "2297759084121208",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -243,6 +248,9 @@
    "2767208373714973",
    "2767298667039277",
    "2767307480371729",
+   "2767344463701364",
+   "2767378407031303",
+   "2767459703689840",
    "2774751259608281",
    "2777249669358440",
    "2778138729269534",
@@ -328,7 +336,9 @@
    "3415747082149132",
    "3415781265479047",
    "3415811282142712",
-   "3415908958799611"
+   "3415908958799611",
+   "3416112848779222",
+   "3416131385444035"
   ],
   "primed": true,
   "n": {
@@ -346,7 +356,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mx1jc6i713qv8rru8f",
    "sd_mx1p8lvk22d2lsup3x",
    "sd_mx1v4koh237drh8coy",
    "sd_mx211ch7bpaylsz1a",
@@ -375,13 +384,14 @@
    "sd_mx5wvmspyzhcxchog",
    "sd_mx63ugqsk53uvjv34",
    "sd_mx6at2qi218t38rw2i",
-   "sd_mx6hx0ws1mj7d4xw9t"
+   "sd_mx6hx0ws1mj7d4xw9t",
+   "sd_mx6pt0sl11v73ealu9"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 1.26,
-   "https://www.facebook.com/groups/449027048994430/": 2.82,
-   "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.14,
-   "https://www.facebook.com/groups/575297962860739/": 2.45
+   "https://www.facebook.com/groups/rentflatkosice/": 1.78,
+   "https://www.facebook.com/groups/449027048994430/": 3.47,
+   "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.1,
+   "https://www.facebook.com/groups/575297962860739/": 2.31
   }
  },
  "backfill_20261124": true,
