@@ -19,12 +19,12 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 581
+   "2026-12": 609
   },
   "snapshot_at": "2026-12-05T02:15:36+00:00",
   "last_trigger": "2026-12-05T02:15:36+00:00",
   "interval_min": 269,
-  "last_count": 27,
+  "last_count": 28,
   "seen": [
    "2287927591771024",
    "2288229525074164",
@@ -242,6 +242,8 @@
    "2299810710582712",
    "2299811770582606",
    "2299911167239333",
+   "2300071830556600",
+   "2300075147222935",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -331,6 +333,7 @@
    "2788552818228125",
    "2788944021522338",
    "2789890451427695",
+   "2789894638093943",
    "3404002149990292",
    "3404140176643156",
    "3404184476638726",
@@ -445,8 +448,8 @@
   "primed": true,
   "n": {
    "https://www.facebook.com/groups/rentflatkosice/": 4,
-   "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 5,
-   "https://www.facebook.com/groups/575297962860739/": 8,
+   "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 4,
+   "https://www.facebook.com/groups/575297962860739/": 7,
    "https://www.facebook.com/groups/449027048994430/": 11
   },
   "primed_groups": [
@@ -458,7 +461,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mx3ds3191bighzxpos",
    "sd_mx3jokco1crq7x1rbp",
    "sd_mx3qn5cy1xp3y86wky",
    "sd_mx3xma1xui30q1mvn",
@@ -487,15 +489,15 @@
    "sd_mx8plxli3icr2zlb1",
    "sd_mx8z9fte24mgs0daee",
    "sd_mx98wi9x11up8afy32",
-   "sd_mx9ijpvx2awj02s5vq"
+   "sd_mx9ijpvx2awj02s5vq",
+   "sd_mx9s6ol81rjwv5wog4"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 1.19,
-   "https://www.facebook.com/groups/449027048994430/": 5.99,
-   "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.91,
-   "https://www.facebook.com/groups/575297962860739/": 2.28
-  },
-  "snapshot": "sd_mx9s6ol81rjwv5wog4"
+   "https://www.facebook.com/groups/rentflatkosice/": 0.83,
+   "https://www.facebook.com/groups/449027048994430/": 4.79,
+   "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.94,
+   "https://www.facebook.com/groups/575297962860739/": 1.6
+  }
  },
  "backfill_20261124": true,
  "tg_pending": {}
