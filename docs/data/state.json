@@ -19,10 +19,10 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 834
+   "2026-12": 850
   },
-  "snapshot_at": "2026-12-06T15:30:54+00:00",
-  "last_trigger": "2026-12-06T15:30:54+00:00",
+  "snapshot_at": "2026-12-06T18:15:41+00:00",
+  "last_trigger": "2026-12-06T18:15:41+00:00",
   "interval_min": 154,
   "last_count": 16,
   "seen": [
@@ -275,6 +275,9 @@
    "2301811557049294",
    "2301824303714686",
    "2301923317038118",
+   "2301957593701357",
+   "2302004687029981",
+   "2302008633696253",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -478,6 +481,9 @@
    "3418034201920420",
    "3418184348572072",
    "3418264958564011",
+   "3418293818561125",
+   "3418313791892461",
+   "3418323978558109",
    "3418529485204225",
    "3418781975178976",
    "3419579728432534",
@@ -489,7 +495,7 @@
   "n": {
    "https://www.facebook.com/groups/rentflatkosice/": 3,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 3,
-   "https://www.facebook.com/groups/575297962860739/": 3,
+   "https://www.facebook.com/groups/575297962860739/": 5,
    "https://www.facebook.com/groups/449027048994430/": 7
   },
   "primed_groups": [
@@ -501,7 +507,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mx5pdiws9id1c6f31",
    "sd_mx5wvmspyzhcxchog",
    "sd_mx63ugqsk53uvjv34",
    "sd_mx6at2qi218t38rw2i",
@@ -530,13 +535,14 @@
    "sd_mxbkhkhy1n5zujd29",
    "sd_mxbpba2o1ft1j5xvcs",
    "sd_mxbu4s1o1t10zt5kh7",
-   "sd_mxc01b48pb1qh7gw7"
+   "sd_mxc01b48pb1qh7gw7",
+   "sd_mxc5xfi0oswhjb1j0"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 0.57,
-   "https://www.facebook.com/groups/449027048994430/": 3.79,
-   "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.22,
-   "https://www.facebook.com/groups/575297962860739/": 0.08
+   "https://www.facebook.com/groups/rentflatkosice/": 0.4,
+   "https://www.facebook.com/groups/449027048994430/": 3.55,
+   "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.15,
+   "https://www.facebook.com/groups/575297962860739/": 0.96
   }
  },
  "backfill_20261124": true,
