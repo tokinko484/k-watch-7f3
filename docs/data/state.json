@@ -19,7 +19,7 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 961
+   "2026-12": 975
   },
   "snapshot_at": "2026-12-07T14:45:48+00:00",
   "last_trigger": "2026-12-07T14:45:48+00:00",
@@ -290,6 +290,11 @@
    "2302808543616262",
    "2302813773615739",
    "2302826836947766",
+   "2302944463602670",
+   "2302969426933507",
+   "2302976753599441",
+   "2302977080266075",
+   "2303018846928565",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -506,14 +511,17 @@
    "3419695211754319",
    "3420433258347181",
    "3422405928149914",
-   "3422506628139844"
+   "3422506628139844",
+   "3422612964795877",
+   "3422643668126140",
+   "3422690188121488"
   ],
   "primed": true,
   "n": {
    "https://www.facebook.com/groups/rentflatkosice/": 3,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 3,
-   "https://www.facebook.com/groups/575297962860739/": 3,
-   "https://www.facebook.com/groups/449027048994430/": 5
+   "https://www.facebook.com/groups/575297962860739/": 5,
+   "https://www.facebook.com/groups/449027048994430/": 7
   },
   "primed_groups": [
    "https://www.facebook.com/groups/rentflatkosice/",
@@ -524,7 +532,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mx7bsp5219i116ioda",
    "sd_mx7jtgeajczmg5qvm",
    "sd_mx7ujb661ohjjdxd4a",
    "sd_mx858ue51gcg37mwb2",
@@ -553,15 +560,15 @@
    "sd_mxcukh2yt1hitsru4",
    "sd_mxczeuai1hi2v6o60v",
    "sd_mxd47yhp2817tp11o1",
-   "sd_mxd91zkgcmmp3jbk8"
+   "sd_mxd91zkgcmmp3jbk8",
+   "sd_mxddv5lu2mjael64i3"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 0.08,
-   "https://www.facebook.com/groups/449027048994430/": 2.59,
+   "https://www.facebook.com/groups/rentflatkosice/": 0.06,
+   "https://www.facebook.com/groups/449027048994430/": 3.31,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
-   "https://www.facebook.com/groups/575297962860739/": 0.75
-  },
-  "snapshot": "sd_mxddv5lu2mjael64i3"
+   "https://www.facebook.com/groups/575297962860739/": 1.42
+  }
  },
  "backfill_20261124": true,
  "tg_pending": {}
