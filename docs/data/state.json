@@ -19,13 +19,14 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 1205
+   "2026-12": 1228
   },
   "snapshot_at": "2026-12-09T08:30:52+00:00",
   "last_trigger": "2026-12-09T08:30:52+00:00",
   "interval_min": 221,
-  "last_count": 26,
+  "last_count": 23,
   "seen": [
+   "2165954220635029",
    "2287927591771024",
    "2288229525074164",
    "2288340228396427",
@@ -330,6 +331,9 @@
    "2304386550125128",
    "2304402180123565",
    "2304735380090245",
+   "2304899596740490",
+   "2304913880072395",
+   "2304968346733615",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -591,7 +595,7 @@
   "n": {
    "https://www.facebook.com/groups/rentflatkosice/": 4,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 3,
-   "https://www.facebook.com/groups/575297962860739/": 7,
+   "https://www.facebook.com/groups/575297962860739/": 6,
    "https://www.facebook.com/groups/449027048994430/": 9
   },
   "primed_groups": [
@@ -603,7 +607,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mxa9vmwq1jd38dac0m",
    "sd_mxahdql218h6x2bo43",
    "sd_mxaovyo91f2aqoragd",
    "sd_mxavufie1qcgu7hogy",
@@ -632,15 +635,15 @@
    "sd_mxeuwzqw2lnof0wmkn",
    "sd_mxf4kus92moy5g5r2x",
    "sd_mxfe7rdv15w4lyevcc",
-   "sd_mxfnb5n2gygiix4p6"
+   "sd_mxfnb5n2gygiix4p6",
+   "sd_mxfvd1ca2dcbihrn83"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 0.97,
-   "https://www.facebook.com/groups/449027048994430/": 3.06,
+   "https://www.facebook.com/groups/rentflatkosice/": 0.68,
+   "https://www.facebook.com/groups/449027048994430/": 3.34,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
-   "https://www.facebook.com/groups/575297962860739/": 1.78
-  },
-  "snapshot": "sd_mxfvd1ca2dcbihrn83"
+   "https://www.facebook.com/groups/575297962860739/": 1.25
+  }
  },
  "backfill_20261124": true,
  "tg_pending": {}
