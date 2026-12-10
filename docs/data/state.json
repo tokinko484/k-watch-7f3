@@ -19,12 +19,12 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 1413
+   "2026-12": 1440
   },
-  "snapshot_at": "2026-12-10T14:45:57+00:00",
-  "last_trigger": "2026-12-10T14:45:57+00:00",
-  "interval_min": 279,
-  "last_count": 29,
+  "snapshot_at": "2026-12-10T19:15:40+00:00",
+  "last_trigger": "2026-12-10T19:15:40+00:00",
+  "interval_min": 260,
+  "last_count": 27,
   "seen": [
    "2165954220635029",
    "2287927591771024",
@@ -373,6 +373,11 @@
    "2306218986608551",
    "2306226749941108",
    "2306259736604476",
+   "2306420526588397",
+   "2306456379918145",
+   "2306569233240193",
+   "2306586196571830",
+   "2306607269903056",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -664,9 +669,9 @@
   ],
   "primed": true,
   "n": {
-   "https://www.facebook.com/groups/rentflatkosice/": 5,
+   "https://www.facebook.com/groups/rentflatkosice/": 4,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 3,
-   "https://www.facebook.com/groups/575297962860739/": 8,
+   "https://www.facebook.com/groups/575297962860739/": 7,
    "https://www.facebook.com/groups/449027048994430/": 11
   },
   "primed_groups": [
@@ -678,7 +683,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mxbpba2o1ft1j5xvcs",
    "sd_mxbu4s1o1t10zt5kh7",
    "sd_mxc01b48pb1qh7gw7",
    "sd_mxc5xfi0oswhjb1j0",
@@ -707,13 +711,14 @@
    "sd_mxgvshyddj54wr35m",
    "sd_mxh5g2giixk2c3x4c",
    "sd_mxhe0q2kacnk6paub",
-   "sd_mxho74wk24xz7jto24"
+   "sd_mxho74wk24xz7jto24",
+   "sd_mxhxu3ip1xy2p18sy7"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 1.14,
-   "https://www.facebook.com/groups/449027048994430/": 5.29,
-   "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.21,
-   "https://www.facebook.com/groups/575297962860739/": 2.6
+   "https://www.facebook.com/groups/rentflatkosice/": 0.8,
+   "https://www.facebook.com/groups/449027048994430/": 5.2,
+   "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.15,
+   "https://www.facebook.com/groups/575297962860739/": 1.82
   }
  },
  "backfill_20261124": true,
