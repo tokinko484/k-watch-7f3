@@ -19,12 +19,12 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 1511
+   "2026-12": 1534
   },
   "snapshot_at": "2026-12-11T10:30:58+00:00",
   "last_trigger": "2026-12-11T10:30:58+00:00",
   "interval_min": 221,
-  "last_count": 22,
+  "last_count": 23,
   "seen": [
    "2165954220635029",
    "2287927591771024",
@@ -387,6 +387,8 @@
    "2306726383224478",
    "2307072529856530",
    "2307083753188741",
+   "2307105783186538",
+   "2307227113174405",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -679,6 +681,8 @@
    "3426509764406197",
    "3426530834404090",
    "3426536361070204",
+   "3426587104398463",
+   "3426594837731023",
    "3426752424381931"
   ],
   "primed": true,
@@ -686,7 +690,7 @@
    "https://www.facebook.com/groups/rentflatkosice/": 3,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 3,
    "https://www.facebook.com/groups/575297962860739/": 7,
-   "https://www.facebook.com/groups/449027048994430/": 10
+   "https://www.facebook.com/groups/449027048994430/": 9
   },
   "primed_groups": [
    "https://www.facebook.com/groups/rentflatkosice/",
@@ -697,7 +701,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mxcccy9r14qhzilmug",
    "sd_mxcis383pemqnu49p",
    "sd_mxcoouol1vr8k6szmq",
    "sd_mxcukh2yt1hitsru4",
@@ -726,15 +729,15 @@
    "sd_mxhxu3ip1xy2p18sy7",
    "sd_mxi6ep4n17sg99z4uo",
    "sd_mxiezahh1h7g3mx6qi",
-   "sd_mximhfppojsiort1f"
+   "sd_mximhfppojsiort1f",
+   "sd_mxiuj3d46wiq7l4qv"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 0.27,
-   "https://www.facebook.com/groups/449027048994430/": 3.41,
-   "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.05,
-   "https://www.facebook.com/groups/575297962860739/": 2.12
-  },
-  "snapshot": "sd_mxiuj3d46wiq7l4qv"
+   "https://www.facebook.com/groups/rentflatkosice/": 0.19,
+   "https://www.facebook.com/groups/449027048994430/": 2.99,
+   "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.03,
+   "https://www.facebook.com/groups/575297962860739/": 2.08
+  }
  },
  "backfill_20261124": true,
  "tg_pending": {}
