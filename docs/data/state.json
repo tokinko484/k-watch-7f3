@@ -19,12 +19,12 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 1655
+   "2026-12": 1671
   },
   "snapshot_at": "2026-12-12T09:15:38+00:00",
   "last_trigger": "2026-12-12T09:15:38+00:00",
   "interval_min": 154,
-  "last_count": 18,
+  "last_count": 16,
   "seen": [
    "2165954220635029",
    "2287927591771024",
@@ -404,6 +404,8 @@
    "2307730729790710",
    "2307781599785623",
    "2307839333113183",
+   "2308201619743621",
+   "2308273799736403",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -515,6 +517,8 @@
    "2778138729269534",
    "2778485362587274",
    "2778681912567619",
+   "2778984555870688",
+   "2778985362537274",
    "2779538049129602",
    "2780351659048241",
    "2784741845275889",
@@ -710,7 +714,7 @@
    "https://www.facebook.com/groups/rentflatkosice/": 3,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 3,
    "https://www.facebook.com/groups/575297962860739/": 3,
-   "https://www.facebook.com/groups/449027048994430/": 7
+   "https://www.facebook.com/groups/449027048994430/": 6
   },
   "primed_groups": [
    "https://www.facebook.com/groups/rentflatkosice/",
@@ -721,7 +725,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mxddv5lu2mjael64i3",
    "sd_mxdkaov014u7j5m2et",
    "sd_mxdr9pdwcjachrcvq",
    "sd_mxdzuc8zlx97hub8m",
@@ -750,15 +753,15 @@
    "sd_mxjh1fv925m0668t52",
    "sd_mxjnzqjvruinks9xx",
    "sd_mxjuyi592p6k0g56cb",
-   "sd_mxk1e0aj9582gz9mo"
+   "sd_mxk1e0aj9582gz9mo",
+   "sd_mxk79tkc2g1tt3qsxk"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 0.38,
-   "https://www.facebook.com/groups/449027048994430/": 1.57,
+   "https://www.facebook.com/groups/rentflatkosice/": 0.87,
+   "https://www.facebook.com/groups/449027048994430/": 1.7,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
-   "https://www.facebook.com/groups/575297962860739/": 0.46
-  },
-  "snapshot": "sd_mxk79tkc2g1tt3qsxk"
+   "https://www.facebook.com/groups/575297962860739/": 0.32
+  }
  },
  "backfill_20261124": true,
  "tg_pending": {}
