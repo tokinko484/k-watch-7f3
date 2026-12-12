@@ -2,7 +2,7 @@
  "fails": {
   "Bazoš": 0,
   "Nehnuteľnosti": 0,
-  "TopReality": 0,
+  "TopReality": 1,
   "Bezrealitky": 0,
   "Bazar.sk": 9,
   "Facebook": 0
@@ -19,12 +19,12 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 1736
+   "2026-12": 1754
   },
   "snapshot_at": "2026-12-12T23:01:05+00:00",
   "last_trigger": "2026-12-12T23:01:05+00:00",
   "interval_min": 173,
-  "last_count": 16,
+  "last_count": 18,
   "seen": [
    "2165954220635029",
    "2287927591771024",
@@ -416,6 +416,7 @@
    "2308797709684012",
    "2308799476350502",
    "2308814009682382",
+   "2308869493010167",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -532,6 +533,8 @@
    "2779137412522069",
    "2779538049129602",
    "2779607072475103",
+   "2779648312470979",
+   "2779655959136881",
    "2780351659048241",
    "2784741845275889",
    "2787074875042586",
@@ -746,7 +749,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mxefdffm18ipnoq5pv",
    "sd_mxemcm8i4z91wmmt7",
    "sd_mxeuwzqw2lnof0wmkn",
    "sd_mxf4kus92moy5g5r2x",
@@ -775,15 +777,15 @@
    "sd_mxkcn2h122yjxav9j6",
    "sd_mxkijaon8cvdwziqh",
    "sd_mxkofh802833s05q1u",
-   "sd_mxkucaol2km9jhybnq"
+   "sd_mxkucaol2km9jhybnq",
+   "sd_mxl0rdbp2qzqjqojf6"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 0.61,
-   "https://www.facebook.com/groups/449027048994430/": 2.51,
+   "https://www.facebook.com/groups/rentflatkosice/": 1.03,
+   "https://www.facebook.com/groups/449027048994430/": 2.06,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
-   "https://www.facebook.com/groups/575297962860739/": 1.7
-  },
-  "snapshot": "sd_mxl0rdbp2qzqjqojf6"
+   "https://www.facebook.com/groups/575297962860739/": 1.19
+  }
  },
  "backfill_20261124": true,
  "tg_pending": {}
