@@ -19,7 +19,7 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 1859
+   "2026-12": 1874
   },
   "snapshot_at": "2026-12-13T19:15:44+00:00",
   "last_trigger": "2026-12-13T19:15:44+00:00",
@@ -430,6 +430,12 @@
    "2309575126272937",
    "2309663342930782",
    "2309701652926951",
+   "2309894592907657",
+   "2309897609574022",
+   "2309899772907139",
+   "2309900889573694",
+   "2309924559571327",
+   "2309928349570948",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -746,14 +752,16 @@
    "3429763340747506",
    "3429852817405225",
    "3430752757315231",
-   "3430753360648504"
+   "3430753360648504",
+   "3430876697302837",
+   "3430956827294824"
   ],
   "primed": true,
   "n": {
    "https://www.facebook.com/groups/rentflatkosice/": 3,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 3,
    "https://www.facebook.com/groups/575297962860739/": 3,
-   "https://www.facebook.com/groups/449027048994430/": 6
+   "https://www.facebook.com/groups/449027048994430/": 9
   },
   "primed_groups": [
    "https://www.facebook.com/groups/rentflatkosice/",
@@ -764,7 +772,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mxgbfz8azm6jiapcn",
    "sd_mxgllsny2a4u624end",
    "sd_mxgvshyddj54wr35m",
    "sd_mxh5g2giixk2c3x4c",
@@ -793,15 +800,15 @@
    "sd_mxln9eof27ayo4zpko",
    "sd_mxls2prc1uuhmr4v5k",
    "sd_mxlxfj1424w6i5o56o",
-   "sd_mxm2sbpy11m0vk5tff"
+   "sd_mxm2sbpy11m0vk5tff",
+   "sd_mxm85y0c2py6eedk8k"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 0.08,
-   "https://www.facebook.com/groups/449027048994430/": 2.45,
+   "https://www.facebook.com/groups/rentflatkosice/": 0.06,
+   "https://www.facebook.com/groups/449027048994430/": 3.51,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
-   "https://www.facebook.com/groups/575297962860739/": 0.52
-  },
-  "snapshot": "sd_mxm85y0c2py6eedk8k"
+   "https://www.facebook.com/groups/575297962860739/": 0.96
+  }
  },
  "backfill_20261124": true,
  "tg_pending": {}
