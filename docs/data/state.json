@@ -19,12 +19,12 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 1958
+   "2026-12": 1972
   },
   "snapshot_at": "2026-12-14T11:31:05+00:00",
   "last_trigger": "2026-12-14T11:31:05+00:00",
   "interval_min": 135,
-  "last_count": 15,
+  "last_count": 14,
   "seen": [
    "2165954220635029",
    "2287927591771024",
@@ -440,6 +440,11 @@
    "2310011152896001",
    "2310022692894847",
    "2310459672851149",
+   "2310543439509439",
+   "2310548919508891",
+   "2310553139508469",
+   "2310560202841096",
+   "2310566679507115",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -759,14 +764,17 @@
    "3430752757315231",
    "3430753360648504",
    "3430876697302837",
-   "3430956827294824"
+   "3430956827294824",
+   "3431267133930460",
+   "3431727863884387",
+   "3431965807193926"
   ],
   "primed": true,
   "n": {
    "https://www.facebook.com/groups/rentflatkosice/": 3,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 3,
-   "https://www.facebook.com/groups/575297962860739/": 3,
-   "https://www.facebook.com/groups/449027048994430/": 5
+   "https://www.facebook.com/groups/575297962860739/": 5,
+   "https://www.facebook.com/groups/449027048994430/": 7
   },
   "primed_groups": [
    "https://www.facebook.com/groups/rentflatkosice/",
@@ -777,7 +785,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mxhxu3ip1xy2p18sy7",
    "sd_mxi6ep4n17sg99z4uo",
    "sd_mxiezahh1h7g3mx6qi",
    "sd_mximhfppojsiort1f",
@@ -806,15 +813,15 @@
    "sd_mxml0fb22hs6poxetv",
    "sd_mxmqwumyekyz06zut",
    "sd_mxmwsua7wf75g1jtp",
-   "sd_mxn25plx7bqlm1qmb"
+   "sd_mxn25plx7bqlm1qmb",
+   "sd_mxn6zs85phr33273p"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 0.08,
-   "https://www.facebook.com/groups/449027048994430/": 1.1,
+   "https://www.facebook.com/groups/rentflatkosice/": 0.06,
+   "https://www.facebook.com/groups/449027048994430/": 2.27,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
-   "https://www.facebook.com/groups/575297962860739/": 0.16
-  },
-  "snapshot": "sd_mxn6zs85phr33273p"
+   "https://www.facebook.com/groups/575297962860739/": 1.01
+  }
  },
  "backfill_20261124": true,
  "tg_pending": {}
