@@ -2,7 +2,7 @@
  "fails": {
   "Bazoš": 0,
   "Nehnuteľnosti": 0,
-  "TopReality": 1,
+  "TopReality": 0,
   "Bezrealitky": 0,
   "Bazar.sk": 9,
   "Facebook": 0
@@ -21,9 +21,9 @@
   "usage": {
    "2026-12": 2305
   },
-  "snapshot_at": "2026-12-16T19:01:06+00:00",
-  "last_trigger": "2026-12-16T19:01:06+00:00",
-  "interval_min": 183,
+  "snapshot_at": "2026-12-16T22:30:53+00:00",
+  "last_trigger": "2026-12-16T22:30:53+00:00",
+  "interval_min": 202,
   "last_count": 19,
   "seen": [
    "2165954220635029",
@@ -920,7 +920,8 @@
    "https://www.facebook.com/groups/449027048994430/": 4.29,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
    "https://www.facebook.com/groups/575297962860739/": 1.7
-  }
+  },
+  "snapshot": "sd_mxqpfysy2pujkbafnt"
  },
  "backfill_20261124": true,
  "tg_pending": {}
