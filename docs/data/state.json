@@ -19,10 +19,10 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 2183
+   "2026-12": 2207
   },
-  "snapshot_at": "2026-12-15T22:45:44+00:00",
-  "last_trigger": "2026-12-15T22:45:44+00:00",
+  "snapshot_at": "2026-12-16T02:45:41+00:00",
+  "last_trigger": "2026-12-16T02:45:41+00:00",
   "interval_min": 231,
   "last_count": 24,
   "seen": [
@@ -483,6 +483,7 @@
    "2312050802692036",
    "2312088412688275",
    "2312139552683161",
+   "2312236786006771",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -607,6 +608,7 @@
    "2781748725594271",
    "2782152842220526",
    "2783403475428796",
+   "2783490595420084",
    "2784741845275889",
    "2787074875042586",
    "2787136365036437",
@@ -840,8 +842,8 @@
   "n": {
    "https://www.facebook.com/groups/rentflatkosice/": 3,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 3,
-   "https://www.facebook.com/groups/575297962860739/": 9,
-   "https://www.facebook.com/groups/449027048994430/": 9
+   "https://www.facebook.com/groups/575297962860739/": 8,
+   "https://www.facebook.com/groups/449027048994430/": 8
   },
   "primed_groups": [
    "https://www.facebook.com/groups/rentflatkosice/",
@@ -852,7 +854,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mxkcn2h122yjxav9j6",
    "sd_mxkijaon8cvdwziqh",
    "sd_mxkofh802833s05q1u",
    "sd_mxkucaol2km9jhybnq",
@@ -881,13 +882,14 @@
    "sd_mxomyhrf1xtnc48ozd",
    "sd_mxough412d9lgk8v6g",
    "sd_mxp1ympd2mu28feuas",
-   "sd_mxpaj5g71upk5d8x7d"
+   "sd_mxpaj5g71upk5d8x7d",
+   "sd_mxpj3rcn15x97y2k1j"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 0.35,
-   "https://www.facebook.com/groups/449027048994430/": 3.56,
+   "https://www.facebook.com/groups/rentflatkosice/": 0.54,
+   "https://www.facebook.com/groups/449027048994430/": 2.79,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
-   "https://www.facebook.com/groups/575297962860739/": 3.06
+   "https://www.facebook.com/groups/575297962860739/": 2.14
   }
  },
  "backfill_20261124": true,
