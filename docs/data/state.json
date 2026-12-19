@@ -19,12 +19,12 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 2693
+   "2026-12": 2711
   },
   "snapshot_at": "2026-12-19T13:40:39+00:00",
   "last_trigger": "2026-12-19T13:40:39+00:00",
   "interval_min": 173,
-  "last_count": 20,
+  "last_count": 18,
   "seen": [
    "2165954220635029",
    "2287927591771024",
@@ -550,6 +550,7 @@
    "2315588779004905",
    "2315697358994047",
    "2315697708994012",
+   "2315899295640520",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -688,6 +689,7 @@
    "2786814591754351",
    "2787074875042586",
    "2787136365036437",
+   "2787509555018188",
    "2788261251590615",
    "2788324431584297",
    "2788552818228125",
@@ -959,7 +961,7 @@
    "https://www.facebook.com/groups/rentflatkosice/": 3,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 3,
    "https://www.facebook.com/groups/575297962860739/": 5,
-   "https://www.facebook.com/groups/449027048994430/": 7
+   "https://www.facebook.com/groups/449027048994430/": 6
   },
   "primed_groups": [
    "https://www.facebook.com/groups/rentflatkosice/",
@@ -970,7 +972,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_mxo4qql9154l1t9b8v",
    "sd_mxob5xvt24axfnohs7",
    "sd_mxoh2zxap5j8oas74",
    "sd_mxomyhrf1xtnc48ozd",
@@ -999,15 +1000,15 @@
    "sd_mxtmzy8y1ocn1g6605",
    "sd_mxtvklvo1qm8fklqpo",
    "sd_mxu3m6d4202v0ejyfy",
-   "sd_mxuakjzn10z9z4rdxk"
+   "sd_mxuakjzn10z9z4rdxk",
+   "sd_mxugtmyayy4abu7fg"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 0.18,
-   "https://www.facebook.com/groups/449027048994430/": 1.83,
+   "https://www.facebook.com/groups/rentflatkosice/": 0.43,
+   "https://www.facebook.com/groups/449027048994430/": 1.58,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
-   "https://www.facebook.com/groups/575297962860739/": 1.46
-  },
-  "snapshot": "sd_mxugtmyayy4abu7fg"
+   "https://www.facebook.com/groups/575297962860739/": 1.02
+  }
  },
  "backfill_20261124": true,
  "tg_pending": {}
