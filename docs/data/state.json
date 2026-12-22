@@ -21,8 +21,8 @@
   "usage": {
    "2026-12": 3130
   },
-  "snapshot_at": "2026-12-22T12:01:10+00:00",
-  "last_trigger": "2026-12-22T12:01:10+00:00",
+  "snapshot_at": "2026-12-22T14:45:51+00:00",
+  "last_trigger": "2026-12-22T14:45:51+00:00",
   "interval_min": 154,
   "last_count": 16,
   "seen": [
@@ -1070,7 +1070,8 @@
    "https://www.facebook.com/groups/449027048994430/": 1.24,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
    "https://www.facebook.com/groups/575297962860739/": 1.24
-  }
+  },
+  "snapshot": "sd_mxyth5ay2klqvs5qkf"
  },
  "backfill_20261124": true,
  "tg_pending": {}
