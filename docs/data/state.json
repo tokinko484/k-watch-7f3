@@ -1,7 +1,7 @@
 {
  "fails": {
   "Bazoš": 0,
-  "Nehnuteľnosti": 0,
+  "Nehnuteľnosti": 1,
   "TopReality": 0,
   "Bezrealitky": 0,
   "Bazar.sk": 9,
@@ -19,12 +19,12 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 3988
+   "2026-12": 4005
   },
-  "snapshot_at": "2026-12-28T10:45:52+00:00",
-  "last_trigger": "2026-12-28T10:45:52+00:00",
-  "interval_min": 144,
-  "last_count": 15,
+  "snapshot_at": "2026-12-28T13:31:05+00:00",
+  "last_trigger": "2026-12-28T13:31:05+00:00",
+  "interval_min": 164,
+  "last_count": 17,
   "seen": [
    "2165954220635029",
    "2287927591771024",
@@ -644,6 +644,9 @@
    "2325476991349417",
    "2325499211347195",
    "2325505301346586",
+   "2325532991343817",
+   "2325543861342730",
+   "2325544501342666",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -811,6 +814,7 @@
    "2797166110719199",
    "2797416360694174",
    "2798015007300976",
+   "2798282373940906",
    "3377370935986747",
    "3379691189088055",
    "3400303110360196",
@@ -1112,13 +1116,18 @@
    "3447869875603519",
    "3448064732250700",
    "3449048125485694",
-   "3449180698805770"
+   "3449180698805770",
+   "3449429142114259",
+   "3449491655441341",
+   "3449533608770479",
+   "3450073415383165",
+   "3450112572045916"
   ],
   "primed": true,
   "n": {
    "https://www.facebook.com/groups/rentflatkosice/": 3,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 3,
-   "https://www.facebook.com/groups/575297962860739/": 5,
+   "https://www.facebook.com/groups/575297962860739/": 7,
    "https://www.facebook.com/groups/449027048994430/": 6
   },
   "primed_groups": [
@@ -1130,7 +1139,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_my395q4m2ptcx2xnln",
    "sd_my3f29f224h768bkrm",
    "sd_my3kxr6hpbv2rxt3m",
    "sd_my3ps3541qojeg5l91",
@@ -1159,13 +1167,14 @@
    "sd_my6qjgr72gnmbyev19",
    "sd_my6vddvb21f4rxrb9e",
    "sd_my706yyc20iuyg5mml",
-   "sd_my75jhcrltwarz9e2"
+   "sd_my75jhcrltwarz9e2",
+   "sd_my7bgg4r1qldgz6kdt"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 0.37,
-   "https://www.facebook.com/groups/449027048994430/": 1.71,
+   "https://www.facebook.com/groups/rentflatkosice/": 0.56,
+   "https://www.facebook.com/groups/449027048994430/": 2.1,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
-   "https://www.facebook.com/groups/575297962860739/": 1.58
+   "https://www.facebook.com/groups/575297962860739/": 2.61
   }
  },
  "backfill_20261124": true,
