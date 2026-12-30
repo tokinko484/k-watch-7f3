@@ -19,12 +19,12 @@
  "filter_v": 4,
  "fb": {
   "usage": {
-   "2026-12": 4248
+   "2026-12": 4261
   },
   "snapshot_at": "2026-12-30T08:15:51+00:00",
   "last_trigger": "2026-12-30T08:15:51+00:00",
   "interval_min": 125,
-  "last_count": 15,
+  "last_count": 13,
   "seen": [
    "2165954220635029",
    "2287927591771024",
@@ -672,6 +672,8 @@
    "2327026124527837",
    "2327029641194152",
    "2327037201193396",
+   "2327480917815691",
+   "2327482237815559",
    "2751505731932834",
    "2752946901788717",
    "2754261978342946",
@@ -1158,13 +1160,16 @@
    "3451503348573505",
    "3451566691900504",
    "3451644601892713",
-   "3451676318556208"
+   "3451676318556208",
+   "3452385805151926",
+   "3452388111818362",
+   "3452594171797756"
   ],
   "primed": true,
   "n": {
    "https://www.facebook.com/groups/rentflatkosice/": 3,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 3,
-   "https://www.facebook.com/groups/575297962860739/": 3,
+   "https://www.facebook.com/groups/575297962860739/": 5,
    "https://www.facebook.com/groups/449027048994430/": 4
   },
   "primed_groups": [
@@ -1176,7 +1181,6 @@
   "usage_fix_1": true,
   "queue": [],
   "counted": [
-   "sd_my5i2ris1iaudwxtq1",
    "sd_my5mczb0n1035sb7k",
    "sd_my5qnyaxsan78zxrg",
    "sd_my5uxt2m19a7revyso",
@@ -1205,15 +1209,15 @@
    "sd_my98k0dh2iqq93zd79",
    "sd_my9ezon628p44g88z3",
    "sd_my9kw21cs3y2dexdi",
-   "sd_my9q91zf1myiolg9j9"
+   "sd_my9q91zf1myiolg9j9",
+   "sd_my9v295418pj663927"
   ],
   "rate": {
-   "https://www.facebook.com/groups/rentflatkosice/": 0.1,
-   "https://www.facebook.com/groups/449027048994430/": 0.95,
+   "https://www.facebook.com/groups/rentflatkosice/": 0.07,
+   "https://www.facebook.com/groups/449027048994430/": 1.26,
    "https://www.facebook.com/groups/byvanieaprenajomKOSICE/": 0.01,
-   "https://www.facebook.com/groups/575297962860739/": 0.48
-  },
-  "snapshot": "sd_my9v295418pj663927"
+   "https://www.facebook.com/groups/575297962860739/": 1.24
+  }
  },
  "backfill_20261124": true,
  "tg_pending": {}
