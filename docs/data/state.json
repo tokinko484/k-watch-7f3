@@ -18,9 +18,7 @@
  "max_price": 730,
  "filter_v": 4,
  "fb": {
-  "usage": {
-   "2026-12": 4484
-  },
+  "usage": {},
   "snapshot_at": "2026-12-31T21:31:06+00:00",
   "last_trigger": "2026-12-31T21:31:06+00:00",
   "interval_min": 164,
